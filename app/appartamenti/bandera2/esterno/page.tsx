@@ -10,7 +10,7 @@ export default function EsternoBandera2Page() {
           href="/appartamenti/bandera2"
           className="text-sm font-medium text-sky-700"
         >
-          ← Torna a La Bandera Panorama
+          ← Torna a La Bandera View
         </Link>
 
         {/* INTESTAZIONE */}
@@ -25,7 +25,7 @@ export default function EsternoBandera2Page() {
 
           <p className="mt-4 leading-7 text-stone-600">
             Informazioni sul balcone e sulla vista panoramica di
-            La Bandera Panorama.
+            La Bandera View.
           </p>
         </div>
 
@@ -64,7 +64,7 @@ export default function EsternoBandera2Page() {
           <p className="mt-3 text-sm leading-6 text-stone-600">
             La posizione rialzata permette di osservare il paese dall&apos;alto
             e rappresenta uno degli elementi caratteristici di
-            La Bandera Panorama.
+            La Bandera View.
           </p>
         </div>
 

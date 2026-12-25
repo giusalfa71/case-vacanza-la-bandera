@@ -65,7 +65,7 @@ export default function AppartamentiPage() {
             </div>
           </Link>
 
-          {/* LA BANDERA PANORAMA */}
+          {/* La Bandera View */}
           <Link
             href="/appartamenti/bandera2"
             className="block rounded-2xl bg-stone-50 p-5 ring-1 ring-stone-200 transition hover:bg-stone-100"
@@ -77,7 +77,7 @@ export default function AppartamentiPage() {
                 </div>
 
                 <h2 className="mt-3 text-xl font-semibold">
-                  La Bandera Panorama
+                  La Bandera View
                 </h2>
 
                 <p className="mt-2 text-sm leading-6 text-stone-600">

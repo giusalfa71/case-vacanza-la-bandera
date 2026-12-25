@@ -73,7 +73,7 @@ export default function Bandera2Page() {
         <div className="relative h-72 w-full">
           <Image
             src="/bandera2.webp"
-            alt="La Bandera Panorama"
+            alt="La Bandera View"
             fill
             priority
             sizes="(max-width: 768px) 100vw, 448px"
@@ -90,7 +90,7 @@ export default function Bandera2Page() {
             </p>
 
             <h1 className="text-4xl font-bold tracking-wide">
-              La Bandera Panorama
+              La Bandera View
             </h1>
           </div>
         </div>
@@ -108,7 +108,7 @@ export default function Bandera2Page() {
           {/* INTRODUZIONE */}
           <div className="mt-7">
             <h2 className="text-2xl font-semibold">
-              Benvenuti a La Bandera Panorama
+              Benvenuti a La Bandera View
             </h2>
 
             <p className="mt-3 leading-7 text-stone-600">

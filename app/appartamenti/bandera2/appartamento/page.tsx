@@ -10,7 +10,7 @@ export default function AppartamentoBandera2Page() {
           href="/appartamenti/bandera2"
           className="text-sm font-medium text-sky-700"
         >
-          ← Torna a La Bandera Panorama
+          ← Torna a La Bandera View
         </Link>
 
         {/* INTESTAZIONE */}
@@ -24,7 +24,7 @@ export default function AppartamentoBandera2Page() {
           </h1>
 
           <p className="mt-4 leading-7 text-stone-600">
-            Tutte le principali informazioni su La Bandera Panorama,
+            Tutte le principali informazioni su La Bandera View,
             la disposizione degli ambienti e le caratteristiche della casa.
           </p>
         </div>
@@ -36,7 +36,7 @@ export default function AppartamentoBandera2Page() {
           </div>
 
           <h2 className="mt-3 text-xl font-semibold">
-            La Bandera Panorama
+            La Bandera View
           </h2>
 
           <p className="mt-3 text-sm leading-6 text-stone-600">
@@ -161,7 +161,7 @@ export default function AppartamentoBandera2Page() {
           <p className="mt-3 text-sm leading-6 text-stone-600">
             Dal balcone è possibile osservare il paese di Santa Teresa
             Gallura dall&apos;alto. È uno degli aspetti che distingue
-            La Bandera Panorama dall&apos;altro appartamento.
+            La Bandera View dall&apos;altro appartamento.
           </p>
         </div>
 

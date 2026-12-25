@@ -188,7 +188,7 @@ export default function InfoUtiliPage() {
 
                 <p className="mt-1 text-sm leading-6 text-stone-600">
                   Indicazioni valide per La Bandera Terrace e
-                  La Bandera Panorama.
+                  La Bandera View.
                 </p>
 
                 <div className="mt-4 space-y-2 text-sm leading-6 text-stone-600">

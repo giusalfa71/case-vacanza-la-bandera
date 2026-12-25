@@ -14,7 +14,7 @@ export default function AssistenzaBandera1Page() {
 
         <div className="mt-8">
           <p className="text-sm font-medium uppercase tracking-[0.2em] text-sky-700">
-            La Bandera Panorama
+            La Bandera View
           </p>
 
           <h1 className="mt-3 text-3xl font-semibold">

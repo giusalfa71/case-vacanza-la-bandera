@@ -101,7 +101,7 @@ export default function Home() {
 
                   <div>
                     <p className="text-base font-semibold text-stone-900">
-                      La Bandera Panorama
+                      La Bandera View
                     </p>
 
                     <p className="mt-1 text-xs italic leading-5 text-stone-500">

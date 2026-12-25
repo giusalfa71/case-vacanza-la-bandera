@@ -9,12 +9,12 @@ export default function AriaCondizionatabandera2Page() {
           href="/appartamenti/bandera2"
           className="text-sm font-medium text-sky-700"
         >
-          ← Torna a La Bandera Panorama
+          ← Torna a La Bandera View
         </Link>
 
         <div className="mt-8">
           <p className="text-sm font-medium uppercase tracking-[0.2em] text-sky-700">
-            La Bandera Panorama
+            La Bandera View
           </p>
 
           <h1 className="mt-3 text-3xl font-semibold">
@@ -102,7 +102,7 @@ export default function AriaCondizionatabandera2Page() {
         </div>
 
         <p className="mt-10 text-center text-xs text-stone-400">
-          La Bandera Panorama · Gallura Booking
+          La Bandera View · Gallura Booking
         </p>
 
       </section>

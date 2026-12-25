@@ -10,7 +10,7 @@ export default function RaccoltaDifferenziataBandera2Page() {
           href="/appartamenti/bandera2"
           className="text-sm font-medium text-sky-700"
         >
-          ← Torna a La Bandera Panorama
+          ← Torna a La Bandera View
         </Link>
 
         {/* INTESTAZIONE */}
