@@ -176,57 +176,32 @@ export default function InfoUtiliPage() {
             </div>
           </Link>
 
-          {/* RACCOLTA DIFFERENZIATA IN EVIDENZA */}
-          <div className="rounded-2xl bg-sky-50 p-5 ring-2 ring-sky-300">
+          
+          {/* RACCOLTA DIFFERENZIATA */}
+          <Link
+            href="/info-utili/raccolta-differenziata"
+            className="rounded-2xl bg-sky-50 p-5 ring-2 ring-sky-300 transition hover:bg-sky-100"
+          >
             <div className="flex items-start gap-4">
               <span className="text-2xl">♻️</span>
 
-              <div className="min-w-0">
+              <div>
                 <h2 className="font-semibold text-stone-900">
-                  Raccolta differenziata
+                  Raccolta differenziata 2027
                 </h2>
 
                 <p className="mt-1 text-sm leading-6 text-stone-600">
-                  Indicazioni valide per La Bandera Terrace e
-                  La Bandera View.
+                  Consulta il calendario con giorni e modalità
+                  di raccolta per ogni stagione.
                 </p>
 
-                <div className="mt-4 space-y-2 text-sm leading-6 text-stone-600">
-                  <p>
-                    Separate correttamente organico, plastica e metalli,
-                    carta e cartone, vetro e rifiuto secco residuo.
-                  </p>
-
-                  <p>
-                    Prima di conferire i rifiuti, controllate sempre il
-                    calendario previsto per il giorno di raccolta.
-                  </p>
-
-                  <p>
-                    Se il giorno del check-out non coincide con il giorno
-                    previsto per il ritiro di una determinata tipologia di
-                    rifiuto, non lasciate sacchi all&apos;esterno
-                    dell&apos;appartamento.
-                  </p>
-
-                  <p>
-                    In caso di necessità potete utilizzare l&apos;Ecoisola
-                    comunale, seguendo le modalità di accesso e conferimento
-                    previste dal Comune.
-                  </p>
-                </div>
-
-                <a
-                  href="https://www.comune.santateresagallura.ss.it/it/page/raccolta-differenziata"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-4 block rounded-xl bg-sky-600 px-4 py-3 text-center font-semibold text-white transition hover:bg-sky-700"
-                >
-                  📅 Consulta le informazioni ufficiali
-                </a>
+                <p className="mt-3 text-sm font-medium text-sky-700">
+                  Consulta il calendario →
+                </p>
               </div>
             </div>
-          </div>
+          </Link>
+
 
           {/* SUPERMERCATI */}
           <Link
