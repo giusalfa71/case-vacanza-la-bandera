@@ -1,6 +1,9 @@
 import Link from "next/link";
+import { cookies } from "next/headers";
 
-export default function ContattiPage() {
+export default async function ContattiPage() {
+    const cookieStore = await cookies();
+  const vistaSito = cookieStore.get("vista_accesso")?.value === "sito";
   return (
     <main className="min-h-screen bg-stone-50 text-stone-900">
       <section className="mx-auto min-h-screen max-w-md bg-white px-6 py-8 shadow-sm">
@@ -29,7 +32,9 @@ export default function ContattiPage() {
           </p>
         </div>
 
-        {/* GIUSEPPE */}
+{!vistaSito && (
+          <>
+            {/* GIUSEPPE */}
         <div className="mt-8 rounded-2xl bg-stone-50 p-5 ring-1 ring-stone-200">
           <div className="flex items-center gap-3">
             <span className="text-2xl">👤</span>
@@ -110,7 +115,8 @@ export default function ContattiPage() {
             WhatsApp. Cercheremo di aiutarvi nel più breve tempo possibile.
           </p>
         </div>
-
+ </>
+        )}
         {/* EMERGENZE */}
         <div className="mt-6 rounded-2xl bg-red-50 p-5 ring-1 ring-red-100">
           <h2 className="text-lg font-semibold">
@@ -171,8 +177,8 @@ export default function ContattiPage() {
           </div>
         </div>
 
-        {/* NOTA */}
-        <div className="mt-4 rounded-2xl bg-amber-50 p-5 ring-1 ring-amber-100">
+                {!vistaSito && (
+          <div className="mt-4 rounded-2xl bg-amber-50 p-5 ring-1 ring-amber-100">
           <h2 className="font-semibold">
             💡 Da sapere
           </h2>
@@ -183,7 +189,7 @@ export default function ContattiPage() {
             soggiorno potete invece contattare Giuseppe o Davide.
           </p>
         </div>
-
+        )}
         {/* FOOTER */}
         <p className="mt-9 text-center text-xs text-stone-400">
           Case Vacanza La Bandera · Gallura Booking

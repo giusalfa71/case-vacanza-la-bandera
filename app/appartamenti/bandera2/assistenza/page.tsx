@@ -1,6 +1,10 @@
 import Link from "next/link";
+import { cookies } from "next/headers";
 
-export default function Assistenzabandera2Page() {
+export default async function Assistenzabandera2Page() {
+  const cookieStore = await cookies();
+  const vistaSito = cookieStore.get("vista_accesso")?.value === "sito";
+
   return (
     <main className="min-h-screen bg-stone-50 text-stone-900">
       <section className="mx-auto min-h-screen max-w-md bg-white px-6 py-8 shadow-sm">
@@ -29,7 +33,7 @@ export default function Assistenzabandera2Page() {
         </div>
 
         <div className="mt-8 grid gap-4">
-
+          {!vistaSito && (
           <div className="rounded-2xl bg-stone-50 p-5 ring-1 ring-stone-200">
             <span className="text-2xl">📞</span>
 
@@ -55,7 +59,7 @@ export default function Assistenzabandera2Page() {
 
             </div>
           </div>
-
+          )}
           <div className="rounded-2xl bg-stone-50 p-5 ring-1 ring-stone-200">
             <span className="text-2xl">🆘</span>
 
